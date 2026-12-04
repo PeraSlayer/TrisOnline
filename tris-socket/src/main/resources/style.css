@@ -1,0 +1,61 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #eef1f6;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 14;
+    -fx-padding: 22;
+    -fx-effect: dropshadow(gaussian, rgba(20, 30, 60, 0.12), 18, 0, 0, 4);
+}
+
+.label { -fx-text-fill: #1f2a44; }
+.title { -fx-font-size: 28px; -fx-font-weight: bold; }
+.title-small { -fx-font-size: 20px; -fx-font-weight: bold; }
+.section { -fx-font-size: 17px; -fx-font-weight: bold; }
+.subtitle { -fx-text-fill: #6b7690; }
+.error { -fx-text-fill: #d64545; }
+
+.text-field, .password-field {
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #cfd6e4;
+    -fx-background-color: white;
+    -fx-padding: 9 12 9 12;
+}
+.text-field:focused, .password-field:focused { -fx-border-color: #3b6cf6; }
+
+.button {
+    -fx-background-color: #e3e8f2;
+    -fx-background-radius: 8;
+    -fx-padding: 9 18 9 18;
+    -fx-cursor: hand;
+    -fx-text-fill: #1f2a44;
+}
+.button:hover { -fx-background-color: #d5dcec; }
+.button.primary { -fx-background-color: #3b6cf6; -fx-text-fill: white; -fx-font-weight: bold; }
+.button.primary:hover { -fx-background-color: #2f5ce0; }
+.button.primary:disabled { -fx-opacity: 0.6; }
+.button.link { -fx-background-color: transparent; -fx-text-fill: #3b6cf6; -fx-padding: 4 0 0 0; }
+.button.link:hover { -fx-underline: true; }
+
+.button.cell {
+    -fx-font-size: 54px;
+    -fx-font-weight: bold;
+    -fx-background-color: white;
+    -fx-border-color: #cfd6e4;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-cursor: default;
+}
+.button.cell.playable { -fx-cursor: hand; }
+.button.cell.playable:hover { -fx-background-color: #eef3ff; -fx-border-color: #3b6cf6; }
+.x { -fx-text-fill: #3b6cf6; }
+.o { -fx-text-fill: #e0654f; }
+
+.table-view { -fx-background-radius: 8; -fx-border-color: #e3e8f2; -fx-border-radius: 8; }
+.table-cell.win { -fx-text-fill: #1f9d55; -fx-font-weight: bold; }
+.table-cell.loss { -fx-text-fill: #d64545; -fx-font-weight: bold; }
+.table-cell.draw { -fx-text-fill: #8a6d00; -fx-font-weight: bold; }
